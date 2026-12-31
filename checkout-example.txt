@@ -1,0 +1,1 @@
+Fictional checkout example: display the return date below the title.
